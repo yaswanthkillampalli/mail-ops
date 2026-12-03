@@ -1,0 +1,32 @@
+[
+  {
+    "name": "Ravi",
+    "dept": "IT Support",
+    "skills": "passwords, login, SSO, account lockout, MFA, authentication"
+  },
+  {
+    "name": "Priya",
+    "dept": "Software",
+    "skills": "bugs, frontend, backend, API errors, crashes, 500 error, UI glitches"
+  },
+  {
+    "name": "Karthik",
+    "dept": "Network Ops",
+    "skills": "wifi, VPN, slow internet, DNS, firewall, connection timeout, network outage"
+  },
+  {
+    "name": "Ananya",
+    "dept": "Hardware",
+    "skills": "laptops, monitor, keyboard, battery, printer, docking station, overheating"
+  },
+  {
+    "name": "Vikram",
+    "dept": "Product",
+    "skills": "feature request, enhancement, new workflow, dashboard export, UI improvement"
+  },
+  {
+    "name": "Meera",
+    "dept": "General Operations",
+    "skills": "billing, onboarding, general inquiry, permissions, policy, miscellaneous"
+  }
+]
