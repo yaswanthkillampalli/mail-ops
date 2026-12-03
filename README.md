@@ -2,6 +2,10 @@
 
 **MailOps** is an AI-powered support email triage, reply management, and Kanban ticket operations platform. It ingests incoming support emails via Resend, runs a hybrid local + cloud ML triage pipeline (DeBERTa zero-shot classification, Groq structured analysis & reply suggestions, and MiniLM semantic staff routing), persists data in Supabase, and provides a responsive React workspace for support teams.
 
+## Demo
+
+[Watch the MailOps demo video](https://drive.google.com/file/d/1z43lOct-FTzg6ARkW3jIr_NfJJrJbw2Z/view?usp=sharing)
+
 ## Key Features
 
 - **Automated Email Ingestion & AI Triage:**
