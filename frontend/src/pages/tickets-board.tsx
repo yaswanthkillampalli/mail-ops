@@ -19,7 +19,7 @@ import {
   type TicketStatus,
   type TicketsResponse,
 } from "@/features/tickets/tickets.types"
-import { getErrorMessage, getJson } from "@/lib/api"
+import { apiUrl, getErrorMessage, getJson } from "@/lib/api"
 import { notify } from "@/lib/notifications"
 
 function TicketsBoard() {
@@ -125,7 +125,9 @@ function TicketsBoard() {
     setBusyTicketId(ticketId)
 
     try {
-      const response = await fetch(`/tickets/${encodeURIComponent(ticketId)}`, {
+      const response = await fetch(
+        apiUrl(`/tickets/${encodeURIComponent(ticketId)}`),
+        {
         method: "PATCH",
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify(patch),

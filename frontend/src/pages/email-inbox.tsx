@@ -57,7 +57,7 @@ import type {
   EmailListResponse,
   RequestResult,
 } from "@/features/inbox/inbox.types"
-import { getErrorMessage, getJson } from "@/lib/api"
+import { apiUrl, getErrorMessage, getJson } from "@/lib/api"
 import { formatDateTime, priorityVariant } from "@/lib/formatters"
 import { notify } from "@/lib/notifications"
 type ListResult = RequestResult<EmailListResponse>
@@ -275,7 +275,7 @@ function EmailInbox() {
     setBusyAction(action)
 
     try {
-      const response = await fetch(url, {
+      const response = await fetch(apiUrl(url), {
         method: "POST",
         ...(body
           ? {
